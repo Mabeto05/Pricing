@@ -3,7 +3,12 @@
 import numpy 
 import math
 
-d1 = log(K/S)
-d2 = d1 - math.sqrt(sigma)
+def Black-Scholescall(S, K, sigma, r, T) :
+    d1 = log(S/k)*(r+sigma**2/2)
+    d2 = d1 - math.sqrt(sigma)
 
-C = S*norm.cdf(d1) - K*math.exp(-r*T)*norm.cdf(d2)
+  return C = S*norm.cdf(d1) - K*math.exp(-r*T)*norm.cdf(d2)
+
+def Black_Scholesput(S, K, sigma, r, T) : 
+    d1 = log(S/k)*(r+sigma**2/2)
+    d2 = d1 - math.sqrt(sigma)
